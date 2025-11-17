@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>My HxH-holic Eras</title>
+</head>
+<body>
+  <h1>
+    My Top List HxH Arcs
+  </h1>
+  <ol>
+    <li>Kurapika and The spider</li><br><i>my fav episode:</i>
+    <ul>
+      <li><a href= "https://youtu.be/RTR2H20_wIs?si=O2AHOVc2IE_oTJQz">🕸</a></li>
+    </ul>
+    <li>Chimera Ants (esp ending)</li><br><i>my fav episode:</i>
+    <ul>
+      <li><a href= "https://youtu.be/Puhnxn7KxEc?si=-2Oq-n3YIqJpktgq">🐜</a></li>
+    </ul>
+    <li>Greed Island</li><br><i>my fav episode:</i>
+    <ul>
+      <li><a href= "https://youtu.be/mGHPd-eZRKg?si=RTXjlZxkQu4TaviU">🎮</a></li>
+    </ul>
+  </ol>
+</body>
+</html>
